@@ -4,8 +4,8 @@ function Header() {
   return (
     <header>
       <nav>
-        <Link to="/">Home</Link>
-        <Link to="/services">Services</Link>
+        {/* <Link to="/">Home</Link>
+        <Link to="/services">Services</Link> */}
       </nav>
     </header>
   );
