@@ -39,7 +39,7 @@ a {
 
 body {
   font-size: 16px;
-  line-height: 1.2;
+  line-height: 1.5;
   font-weight: 400;
   letter-spacing: normal;
   font-family: "Geist", sans-serif;
@@ -54,7 +54,7 @@ h4,
 h6 {
   font-weight: 700;
   letter-spacing: normal;
-  line-height: 1.2;
+  line-height: 1.1;
   color: var(--color-dark-navy);
 }
 
@@ -112,9 +112,51 @@ h6 {
 }
 
 
+/* Global Hero Badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 158, 194, 0.3);
+  border-radius: 999px;
+  background-color: var(--white);
+  color: var(--color-primary-blue);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
 
+.hero-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--color-accent-orange);
+}
 
+/* Right-moving continuous marquee */
+.hero-marquee-track {
+  animation: marquee-right 30s linear infinite;
+  will-change: transform;
+}
 
+@keyframes marquee-right {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Pause when hovered */
+.hero-marquee:hover .hero-marquee-track {
+  animation-play-state: paused;
+}
 /* responsive css only */
 @media(max-width:1599px) {
   .container {
