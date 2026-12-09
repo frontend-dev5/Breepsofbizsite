@@ -10,7 +10,7 @@ function App() {
     <Routes>
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
-        <Route path="/services" element={<Services />} />
+        <Route path="/Services" element={<Services />} />
       </Route>
     </Routes>
   );
